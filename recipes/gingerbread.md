@@ -1,42 +1,34 @@
-Gingerbread dough
+\# Gingerbread dough
 
 
 
-Ingredients
+\## Ingredients
 
-\-----------------------------------
+\- 250 g light syrup
 
-250g light syrup
+\- 170 g sugar
 
-170g sugar
+\- 250 g butter
 
-250g butter
+\- 1 package gingerbread seasoning
 
-1 package gingerbread seasoning
+\- 2 eggs
 
-2 eggs
+\- 600 g flour
 
-600g flour
+\- 2 tsp baking soda
 
-2 tsp baking soda
-
-pinch of salt
+\- Pinch of salt
 
 
 
-Instructions
+\## Instructions
 
-\-----------------------------------
+1\. Heat the syrup, sugar and seasoning in a pot until boiling.
 
-Heat the syrup, sugar and seasoning in a pot until boiling.
+2\. Take off the heat, add the butter and mix until it melts. Let the mixture cool.
 
-Take off heat and add butter, mix until it melts and let the mixture cool.
+3\. Whisk in the eggs.
 
-Whisk in the eggs
-
-Mix in the dry ingredients, make dough into 3 portions and leave in a fridge for at least a day.
-
-
-
-
+4\. Mix in the dry ingredients, divide the dough into 3 portions and leave in the fridge for at least a day.
 
