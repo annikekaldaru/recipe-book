@@ -1,10 +1,6 @@
-Recipe Book
+# Recipe Book
 
 Minu retseptiraamat. Iga retsept on eraldi failis kaustas recipes/.
 
-
-
-Recipes
-
-Retseptid tulekul: koogid
-
+## Recipes
+- [Gingerbread dough](recipes/gingerbread.md)
