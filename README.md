@@ -4,6 +4,6 @@ Minu retseptiraamat. Iga retsept on eraldi failis kaustas recipes/.
 
 ## Recipes
 
-* [Gingerbread dough](recipes/gingerbread.md)
-* Retsept tulekul: kook
+- [Gingerbread](recipes/gingerbread.md)
+- [Meatball soup](recipes/soup.md)
 
