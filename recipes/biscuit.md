@@ -4,15 +4,15 @@
 
 \## Ingredients
 
-\- 200g butter
+\- 400g butter
 
-\- 85g sugar
+\- 170g sugar
 
-\- 250g flour
+\- 500g flour
 
-\- pinch of salt
+\- big pinch of salt
 
-\- pinch of vanilla sugar
+\- big pinch of vanilla sugar
 
 
 
